@@ -18,4 +18,3 @@ fmt:
     just --unstable --fmt
     golangci-lint fmt
     go mod tidy
-    ratchet pin .github/workflows/*.yml
